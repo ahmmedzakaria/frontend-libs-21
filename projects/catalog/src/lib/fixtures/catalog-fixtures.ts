@@ -273,6 +273,34 @@ const site: CatalogSiteView = {
     description: 'Synthetic Phase 0 catalog fixture site.',
     canonicalPath: '/',
   },
+  layout: {
+    activeProfileCode: 'PUBLIC_SAFE_DEFAULT',
+    availableProfiles: [{
+      code: 'PUBLIC_SAFE_DEFAULT',
+      name: 'Public Safe Default',
+      layoutType: 'PUBLIC',
+      navigationMode: 'MODULE_LIST',
+      themeMode: 'LIGHT',
+      density: 'COMFORTABLE',
+      topbarEnabled: true,
+      sidebarEnabled: false,
+      sidebarCollapsed: false,
+      footerEnabled: true,
+      breadcrumbEnabled: true,
+      commandBarEnabled: false,
+      rtlEnabled: false,
+    }],
+    themes: [{
+      id: 'purple',
+      label: 'Purple Corporate',
+      base: 'light',
+      swatch: '#6b3fa0',
+      primaries: {
+        text: '#1a222c', paper: '#f3f5f7', card: '#ffffff', accent: '#6b3fa0',
+        amber: '#a8630b', red: '#9f2b2b', success: '#1c7a4c', info: '#2f7dd1',
+      },
+    }],
+  },
 };
 
 export interface CatalogFixtureSet {
